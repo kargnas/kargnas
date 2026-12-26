@@ -1,4 +1,4 @@
-I'm Sangrak, founder and CEO of [OP.GG](https://op.gg). I started building gaming community sites as a kid and have been shipping side projects in PHP since 2004. These days it's mostly AI agent tools, macOS menu-bar apps and Laravel packages.
+I'm Sangrak, founder and CEO of [OP.GG](https://op.gg). I started building gaming community sites as a kid and have been shipping side projects in PHP since 2004. These days it's mostly AI agent tools, macOS apps and Laravel packages.
 
 ### Personal Projects
 
