@@ -11,6 +11,10 @@ I'm Sangrak, founder and CEO of [OP.GG](https://op.gg). I started building gamin
 - [reme-magpie-plugin](https://github.com/kargnas/reme-magpie-plugin) — magpie plugin: search your REME meeting recordings, read summaries and transcripts, and review to-dos from any agent `JavaScript`
 - [skills](https://github.com/kargnas/skills) — A selection of the agent skills I use in Claude Code, Codex and OpenCode `Python`
 - [opencode-large-image-optimizer](https://github.com/kargnas/opencode-large-image-optimizer) — OpenCode plugin: shrinks oversized images before they hit model API limits `TypeScript`
+- [hotgoal](https://github.com/kargnas/hotgoal) — macOS menu-bar app: pick a temperature for your Mac's case and it adjusts the fans to hold it `Swift`
+- [cc-plugin-cache-notice](https://github.com/kargnas/cc-plugin-cache-notice) — Claude Code plugin: tells you after each response whether the prompt cache was reused or broke, and why `JavaScript`
+- [ai-ti-sans](https://github.com/kargnas/ai-ti-sans) — A Korean font that draws a wavy underline under phrases that sound AI-written `Python`
+- [REME](https://reme.day) — Turns recordings into searchable transcripts, summaries and to-dos `PHP`
 
 ### VS Code Extensions
 
@@ -25,5 +29,14 @@ I'm Sangrak, founder and CEO of [OP.GG](https://op.gg). I started building gamin
 - [opgginc/opgg-ai-devops](https://github.com/opgginc/opgg-ai-devops) 🔒 — Automatic AI code review for OP.GG `TypeScript`
 - [opgginc/laravel-mcp-server](https://github.com/opgginc/laravel-mcp-server) — MCP server package for Laravel (Streamable HTTP + SSE) `PHP`
 - [prism-php/prism](https://github.com/prism-php/prism) — Typed LLM outputs in PHP — supports GPT, Claude, Gemini (contributor) `PHP`
+
+### Cooking 🔒
+
+Not public yet.
+
+- **voxgrep** — grep for sound: find parts of an audio file with a regular expression `Rust`
+- **hk-citywalk** — A 3D web game set in the streets of Hong Kong and Kowloon Walled City `JavaScript`
+- **even-listening** — Live transcript and AI cues on Even Realities G2 smart glasses `TypeScript`
+- **screen-translator** — Android app that translates the text on your screen in place `Kotlin`
 
 [![Tokscale Stats](https://tokscale.ai/api/embed/kargnas/svg?theme=light&template=blueprint&color=YlGnBu&graph=1&rank=total&tokens=compact&cost=compact)](https://tokscale.ai/u/kargnas)
